@@ -1,1 +1,1 @@
-{"payload":"{\"version\":\"R1.8.0\",\"seq\":1797165033474,\"expires\":1804941033474,\"notes\":\"新增电话与城市两堂情境课，修正第四册课号，改进复习与存档。\",\"paused\":true}","signature":"Tt83aNPWBkZVn166uz27yTsMeeYucjMze2iXHLZLdfR2jk1pAtHA4n7J0engaXuAhPYB4M+MbsC8vXV1aMLTQQ=="}
+{"payload":"{\"version\":\"R1.8.0\",\"seq\":1797184859844,\"expires\":1804960859844,\"notes\":\"新增第一、二册情境课和单文件极简版，修正第四册课号，支持导入前预览和备份。\",\"paused\":false}","signature":"17baftzePY+70smrrRBKKiYLF+J+6IsBpEB3nczNAd5kubDCHRCpEAmFPRj6hu2EAbnidr1CE09nWjsByAfRfg=="}
