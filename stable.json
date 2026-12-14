@@ -1,1 +1,1 @@
-{"payload":"{\"version\":\"R1.8.0\",\"seq\":1797184859844,\"expires\":1804960859844,\"notes\":\"新增第一、二册情境课和单文件极简版，修正第四册课号，支持导入前预览和备份。\",\"paused\":false}","signature":"17baftzePY+70smrrRBKKiYLF+J+6IsBpEB3nczNAd5kubDCHRCpEAmFPRj6hu2EAbnidr1CE09nWjsByAfRfg=="}
+{"payload":"{\"version\":\"R1.8.1\",\"seq\":1797222589584,\"expires\":1804998589584,\"notes\":\"单词本按需加载，手机操作排成一行。新增分档达标和自定义步骤难度，优化精通词复习间隔及小屏显示。\",\"paused\":false}","signature":"6E0oFoNUnbxNiyGWEEpIwTf4fQ19l94Hv8ZTiHZRHD2Hl4Q2vMLIaEKbvvY+ukd4i7r2xY0Xv7AhkGTRzrub8w=="}
